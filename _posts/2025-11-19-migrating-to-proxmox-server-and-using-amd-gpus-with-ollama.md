@@ -372,7 +372,7 @@ sudo apt install amdgpu-dkms
 ```
 
 
-And then update the grub config as per [comment #1](https://github.com/ROCm/ROCm/issues/5671), here is what I had to make sure I allocate 64GB:
+And then update the grub config as per [comment #1](https://github.com/ROCm/legacy-rocm-build/issues/5671), here is what I had to make sure I allocate 64GB:
 
 ```
 > cat /etc/default/grub.d/amdgpu.cfg
@@ -471,7 +471,7 @@ Device  Node  IDs              Temp    Power     Partitions          SCLK  MCLK 
 =============================================== End of ROCm SMI Log ================================================
 ```
 
-Check out the full output of `rocminfo` in [comment #2](https://github.com/ROCm/ROCm/issues/5671#issuecomment-3545735279)
+Check out the full output of `rocminfo` in [comment #2](https://github.com/ROCm/legacy-rocm-build/issues/5671#issuecomment-3545735279)
 
 ### Pass through GPU to open-webui
 

@@ -15,7 +15,7 @@ I wanted to try out a simple use case of having an agent automatically create dr
 Some of those steps didn't end up working out, but let's cover the journey. 
 
 ## Improving Ollama NFS PVC performance
-I don't really have that much space for my [rook ceph](/2024/07/using-rook-ceph/) setup (and I usually only use that for heavy writes, like databases), so I used `nfs` based CSI [nfs-subdir-external-provisioner](https://github.com/kubernetes-sigs/nfs-subdir-external-provisioner) for the [ollama](migrating-to-proxmox-server-and-using-amd-gpus-with-ollama/#installing-ollama-with-rocm) pod. I did realize it took a while to download big models. To help out I did make one modification and added the following `MountOptions`:
+I don't really have that much space for my [rook ceph](/2024/07/using-rook-ceph/) setup (and I usually only use that for heavy writes, like databases), so I used `nfs` based CSI [nfs-subdir-external-provisioner](https://github.com/kubernetes-sigs/nfs-subdir-external-provisioner) for the [ollama](/2025/11/migrating-to-proxmox-server-and-using-amd-gpus-with-ollama/#installing-ollama-with-rocm) pod. I did realize it took a while to download big models. To help out I did make one modification and added the following `MountOptions`:
 
 ```
 apiVersion: storage.k8s.io/v1
