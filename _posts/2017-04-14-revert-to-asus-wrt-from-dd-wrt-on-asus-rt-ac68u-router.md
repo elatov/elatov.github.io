@@ -159,7 +159,7 @@ After upgrading the stock Asus Firmware to the Merlin Firmware here were the res
 
 ![asus-merlin-only-ether2](https://raw.githubusercontent.com/elatov/upload/master/asuswrt-install/asus-merlin-only-ether2.png)
 
-Very similar results and I get cool features, like SNMP and traffic stats saved to a usb disk (full list is available [here](https://asuswrt.lostrealm.ca/features)). I also ran a test with wi-fi and it was pretty much the same accross both versions of AsusWRT:
+Very similar results and I get cool features, like SNMP and traffic stats saved to a usb disk (full list is available [here](https://www.asuswrt-merlin.net/features)). I also ran a test with wi-fi and it was pretty much the same accross both versions of AsusWRT:
 
 
 ![asus-merlin-only-wifi](https://raw.githubusercontent.com/elatov/upload/master/asuswrt-install/asus-merlin-only-wifi.png)

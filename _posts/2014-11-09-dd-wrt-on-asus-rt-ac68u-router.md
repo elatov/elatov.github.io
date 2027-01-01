@@ -215,7 +215,7 @@ But the **fwbuilder** script actually uses the `ip addr` functionality for some 
 - [Does 'ip rule' work in latest DD-WRT builds?](http://www.dd-wrt.com/phpBB2/viewtopic.php?p=896793)
 - [Dual WAN, selected traffic over second WAN (help needed!)](http://www.dd-wrt.com/phpBB2/viewtopic.php?p=781477)
 - [/usr/sbin/ip not working in 18777](http://www.dd-wrt.com/phpBB2/viewtopic.php?t=162947)
-- ['ip rule' command broken in 21676 mega](http://svn.dd-wrt.com/ticket/3033)
+- 'ip rule' command broken in 21676 mega (DD-WRT Trac ticket 3033, now offline — see [DD-WRT Policy Based Routing](https://wiki.dd-wrt.com/wiki/index.php/Policy_Based_Routing))
 - [WZR-HP-G450H iproute2 tools](http://www.dd-wrt.com/phpBB2/viewtopic.php?t=256704)
 
 One of them provides an **ip** binary but it's built for MIPS architecture and this new router runs on ARM. So I started to look elsewhere. At first I checked out the [Optware on K3-AC-ARM](http://dd-wrt.com/wiki/index.php/Optware_on_K3-AC-ARM) and that recommended using an **openwrt** repository:
@@ -370,7 +370,7 @@ But that didn't work on this version of the router/dd-wrt.  Here were the defaul
 
 I then read over the following pages:
 
-- [Creating VLANs in DD-WRT (Part 1)](https://michaelpoore.com/2011/07/creating-vlans-in-dd-wrt-part-1/)
+- [Creating VLANs in DD-WRT (DD-WRT Wiki VLAN Support)](https://wiki.dd-wrt.com/wiki/index.php/VLAN_Support)
 - [Asus RT-AC66U, VLAN & WLAN](http://www.dd-wrt.com/phpBB2/viewtopic.php?p=773584)
 - [DD-WRT heading two seperate networks](http://coertvonk.com/?p=11717)
 
